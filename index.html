@@ -263,6 +263,11 @@ footer .sig-svg{height:26px}
 .rl-empty{display:flex;align-items:center;justify-content:center;text-align:center;padding:1rem;
   color:var(--t3);font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
 
+.wk.feature .wk-img{border-color:rgba(117,203,248,.45);
+  box-shadow:0 20px 56px rgba(0,0,0,.55),0 0 0 1px rgba(117,203,248,.25),0 0 46px rgba(117,203,248,.13)}
+.wk.feature .wk-cap{align-items:center}
+.wk.feature .wk-title{font-size:clamp(21px,2.9vw,31px)}
+
 /* ── LEISTUNGEN ── */
 .svc{display:grid;grid-template-columns:64px 1fr;gap:1.6rem 2rem;padding:2.4rem 1.2rem;
   border-radius:18px;transition:background .35s,padding-left .35s var(--ease);position:relative}
@@ -519,6 +524,13 @@ footer .mono a:hover{color:var(--t1)}
     <h2 data-split class="reveal">Selected <span class="it">Work</span></h2>
     <span class="mono reveal d1">Ausgewählte Produktionen</span>
   </div>
+  <div class="work-grid" style="margin-bottom:3.2rem">
+    <div class="wk full reveal feature" onclick="openVideo('M5AAtJu4wNc','Soufian — Kompass (Album-Trailer)')">
+      <div class="wk-img" style="background-image:url(thumb_soufian.jpg)"><div class="wk-play"></div></div>
+      <div class="wk-cap"><span class="wk-title">Soufian — <span class="it">Kompass</span></span><span class="mono">Album-Trailer · Azzlackz</span></div>
+    </div>
+  </div>
+
   <!-- REELS AUS INSTAGRAM -->
   <div class="reels reveal" id="reels" style="display:none">
     <div class="reels-head">
